@@ -1,3 +1,5 @@
+> **This repository has moved to [https://git.ilyba.fr/ybart/collabboard](https://git.ilyba.fr/ybart/collabboard).** This copy is archived and no longer updated.
+
 # CollabBoard 🎨✏️
 
 [![Ruby](https://img.shields.io/badge/Ruby-3.x+-red.svg)](https://ruby-lang.org)
